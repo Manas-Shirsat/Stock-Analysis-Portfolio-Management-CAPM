@@ -113,8 +113,6 @@ Stock-Analysis-Portfolio-Management/
 ├── notebooks/
 │   └── stock_analysis.ipynb
 │
-├── visuals/
-│
 ├── presentation/
 │   └── capstone_presentation.pdf
 │
